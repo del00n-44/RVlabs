@@ -1,0 +1,34 @@
+{
+  "N": 4,
+  "Q": 0,
+  "Y": 26,
+  "variant": 15,
+  "dimension": 8,
+  "lower": -10.0,
+  "upper": 10.0,
+  "population": 100,
+  "elite": 2,
+  "generations": 200,
+  "tournament_size": 3,
+  "crossover_probability": 0.9,
+  "mutation_probability": 0.125,
+  "sigma_decay_ratio": 0.0001,
+  "runs": 20,
+  "success_threshold": 1e-05,
+  "methods": [
+    {
+      "name": "ga_scale_005",
+      "sigma_scale": 0.05,
+      "seed_start": 260400
+    },
+    {
+      "name": "ga_scale_015",
+      "sigma_scale": 0.15,
+      "seed_start": 261400
+    },
+    {
+      "name": "random",
+      "seed_start": 262400
+    }
+  ]
+}

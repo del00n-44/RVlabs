@@ -1,0 +1,18 @@
+test_crossover_bounds (tests.AlgorithmTests.test_crossover_bounds) ... ok
+test_crossover_disabled (tests.AlgorithmTests.test_crossover_disabled) ... ok
+test_ga_budget_and_elitism (tests.AlgorithmTests.test_ga_budget_and_elitism) ... ok
+test_ga_reproducibility (tests.AlgorithmTests.test_ga_reproducibility) ... ok
+test_known_point (tests.AlgorithmTests.test_known_point) ... ok
+test_mutation_bounds (tests.AlgorithmTests.test_mutation_bounds) ... ok
+test_mutation_disabled (tests.AlgorithmTests.test_mutation_disabled) ... ok
+test_random_budget_reproducibility (tests.AlgorithmTests.test_random_budget_reproducibility) ... ok
+test_schedule (tests.AlgorithmTests.test_schedule) ... ok
+test_tournament_membership (tests.AlgorithmTests.test_tournament_membership) ... ok
+test_vectorized (tests.AlgorithmTests.test_vectorized) ... ok
+test_weights (tests.AlgorithmTests.test_weights) ... ok
+test_zero (tests.AlgorithmTests.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.120s
+
+OK
