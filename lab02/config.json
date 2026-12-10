@@ -1,0 +1,20 @@
+{
+  "data_seed": 15026,
+  "budget": 24,
+  "coverage_percent": 70,
+  "evaluation_budget": 1800,
+  "population": 40,
+  "tournament": 3,
+  "initial_bit_probability": 0.28,
+  "crossover_probability": 0.9,
+  "mutation_probability": 0.0625,
+  "penalty": 10000,
+  "seed_start": 150200,
+  "runs": 20,
+  "methods": [
+    "penalty_uniform",
+    "repair_uniform",
+    "repair_onepoint",
+    "random"
+  ]
+}
