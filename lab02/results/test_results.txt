@@ -1,0 +1,11 @@
+test_budget_and_reproducibility (test_main.LabTests.test_budget_and_reproducibility) ... ok
+test_constraints (test_main.LabTests.test_constraints) ... ok
+test_crossovers (test_main.LabTests.test_crossovers) ... ok
+test_exact (test_main.LabTests.test_exact) ... ok
+test_graph (test_main.LabTests.test_graph) ... ok
+test_repair_counts_internal_work (test_main.LabTests.test_repair_counts_internal_work) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.295s
+
+OK
